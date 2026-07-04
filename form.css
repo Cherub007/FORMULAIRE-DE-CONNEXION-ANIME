@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --police-texte: "Work Sans", sans-serif;
+  --couleur-texte: #21f1a8;
+  --couleur-body: #171717;
+  --couleur-bordure: var(--couleur-texte);
+}
+/* ==========================BASE========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: var(--couleur-body);
+  color: var(--couleur-texte);
+  display: flex;
+  place-items: center;
+  height: 100vh;
+  font-family: var(--police-texte);
+}
+input,
+button {
+  border: none;
+}
+a {
+  text-decoration: none;
+}
+/* =====================FORMULAIRE======================== */
+.connex-form {
+}
